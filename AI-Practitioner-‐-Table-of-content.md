@@ -21,6 +21,16 @@
 10. Amazon Bedrock - Pricing overview
 11. Amazon Bedrock - AI Stylist
 
+## AWS SageMaker
+1. AWS SageMake - Intro
+2. AWS SageMake - Data Tools
+3. AWS SageMake - Models & Humans
+4. AWS SageMake - Governance
+5. AWS SageMake - Consoles
+
+## [Bedrock vs SageMaker](https://docs.aws.amazon.com/decision-guides/latest/bedrock-or-sagemaker/bedrock-or-sagemaker.html)
+
+
 ## Prompt Engineering
 1. What is prompt engineering?
 2. Prompt performance opermization
