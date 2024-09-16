@@ -8,7 +8,12 @@
 5. What is GenAI?
 6. GenAI concepts
 
-## Amazon Bedrock
+## Prompt Engineering
+1. What is prompt engineering?
+2. Prompt performance opermization
+3. Prompt engineering Techniques
+
+## [Amazon Bedrock](https://aws.amazon.com/bedrock/?nc2=type_a)
 1. Intro
 2. AWS Bedroom overview (hands on)
 3. Amazon Bedrock - Foundation Models (FM)
@@ -29,12 +34,49 @@
 5. AWS SageMake - Consoles
 
 ## [Bedrock vs SageMaker](https://docs.aws.amazon.com/decision-guides/latest/bedrock-or-sagemaker/bedrock-or-sagemaker.html)
+1. What are the differences?
+
+## Amazon Q
+1. Intro
+2. Amazon Q - Business
+3. Amazon Q - Apps
+4. Amazon Q - Developer
+5. Amazon Q - AWS Services
+6. Amazon Q - PartyRock
+
+## AI And Machine Learning
+1. Intro
+2. AI & ML - Common exam terms
+3. AI & ML - Training data
+4. AI & ML - Supervised learning
+5. AI & ML - Unsupervised learning
+6. AI & ML - Reinforced learning
+7. AI & ML - Reinforced learning with human feedback
+8. AI & ML - Model evaluation/Metrics
+9. AI & ML - Model fit, varients and bias
+10. AI & ML - Inferencing
+11. AI & ML - When not to use ML
+12. Hyperparatmeters
+
+## AWS Managed AI Services
+1. When to use an AI Managed service
+2. Amazon Comprehend
+3. Amazon Translate
+4. Amazon Transcribe
+5. Amazon Polly
+6. Amazon Rekognition
+7. Amazon Forecast
+8. Amazon Lex
+9. Amazon Personalise
+10. Amazon Textract
+11. Amazon Kendra
+12. Amazon Mechanical Trunk
+13. Amazon Augemented AI
+14. Amazon DeepRacer
+15. Amazon Comprehend Medical & Transcribe
+16. Amazon Hardware for AI
 
 
-## Prompt Engineering
-1. What is prompt engineering?
-2. Prompt performance opermization
-3. Prompt engineering Techniques
 
 
 
